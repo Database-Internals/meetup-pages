@@ -238,7 +238,7 @@ This section describes how to keep the website synchronized with meetup announce
 ### Event Numbering and Sequencing
 
 - Meetups are numbered sequentially: Database Internals Meetup №1, №2, etc.
-- Current status: Meetups #1-12 exist on the website; the next one is #13
+- Current status: Meetups #1-13 exist on the website; the next one is #14
 - **Before creating a post**: Always verify the number from TimepadIn to avoid duplicate numbering
 
 ### Quality Assurance Checklist
@@ -284,7 +284,7 @@ After an event occurs:
 
 ### Past-Tense Rewrite Rules
 
-TimepadIn announcements are written in future tense ("поговорим", "пройдет", "в докладе рассмотрим"). After the event, the post must read as a record of what happened (see `2025-10-15-video9.md`, `2026-03-03-video11.md`, `2026-09-09-video12.md`):
+TimepadIn announcements are written in future tense ("поговорим", "пройдет", "в докладе рассмотрим"). After the event, the post must read as a record of what happened (see `2025-10-15-video9.md`, `2026-03-03-video11.md`, `2026-09-09-video12.md`, `2026-12-09-video13.md`):
 
 - **Excerpt quote:** "В этот раз поговорим про…" → "В этот раз поговорили про…"
 - **Intro:** replace "Приглашаем вас на N-й митап…" with "N-й митап сообщества Database Internals прошёл в гибридном формате — офлайн и онлайн." (or "онлайн", "офлайн" as appropriate)
